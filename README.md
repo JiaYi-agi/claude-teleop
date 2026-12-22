@@ -43,7 +43,7 @@
 ### 2. 安装
 
 ```bash
-git clone https://github.com/licyber00-rgb/claude-teleop.git
+git clone https://github.com/JiaYi-agi/claude-teleop.git
 cd claude-teleop
 python -m venv venv
 venv\Scripts\pip install -r requirements.txt   # Windows
