@@ -1,0 +1,11 @@
+# 凭据 —— 永远不要提交
+config.json
+
+# 运行产物
+bot.log
+bot_stderr.log
+bot_stdout.log
+state/
+inbox/
+__pycache__/
+venv/

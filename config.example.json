@@ -1,0 +1,7 @@
+{
+  "bot_token": "123456789:PUT_YOUR_TOKEN_HERE",
+  "allowed_user_ids": [123456789],
+  "proxy": null,
+  "workdir": ".",
+  "claude_bin": "claude"
+}
